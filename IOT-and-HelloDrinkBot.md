@@ -10,6 +10,9 @@ In the above URL:
 * `12?` contains the drink number (found in the bartendro drinks table)
 * `booze1=120&booze79=120` tells the Pi which booze to pour and how much (in mL)
 
+## IFTTT and connecting to the Internet
+
+
 
 
 
