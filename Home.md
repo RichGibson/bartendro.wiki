@@ -7,4 +7,6 @@ Steps to setup your HelloDrinkBot are simple:
 3. Start up your Pi with the SD card in it, open a browser on your computer and enter http://raspberrypi.local OR the Pi's IP address ([tutorial here](https://www.raspberrypi.org/documentation/remote-access/ip-address.md)). Raspberrypi.local doesn't always work, so it's best to know the Ip of your Pi.  
 4. Start Pouring!  You should now see the DrinkBot menu in your browser, clicking the buttons should cause the pumps to start pumping.
 
-Read more to learn about admin mode and customization. 
+## Adjusting drinks from the Admin Mode
+
+To access Admin mode for the first time the username is `bartendro` and PW `boozemeup`.
