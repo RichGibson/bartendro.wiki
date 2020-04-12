@@ -10,3 +10,8 @@ Steps to setup your HelloDrinkBot are simple:
 ## Adjusting drinks from the Admin Mode
 
 To access Admin mode for the first time the username is `bartendro` and PW `boozemeup`.
+
+## Cleaning the pumps and lines
+1. Place your supply tubes in a clean glass of water. 
+2. Enter admin mode and select the 'clean' button to clear the lines. 
+3. Change the water out until the lines run clear, you may also use a food grade sanitizing solution in the water like [OneStep](https://www.amazon.com/Strange-Brew-1Step-8oz-One-Step/dp/B0064O7VYY/ref=sr_1_5?dchild=1&keywords=star+san&qid=1586708942&s=home-garden&sr=1-5)
