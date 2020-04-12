@@ -23,11 +23,11 @@ To connect to the web, or to allow cloud-based services to send commands to your
 3. Use an online service like WebRelay or Dweet.io to subscribe to the request.
 
 
-Some very useful related tutorials: 
--[Controlling gadgets with Google Home, IFTTT and Node-RED](https://dev.to/krusenas/controlling-gadgets-with-google-home-ifttt-and-node-red-3ea2)
--[IFTTT Maker Channel Behind a Router](https://hackaday.io/project/12714-ifttt-maker-channel-behind-a-router)
--[Operating a Garage door with IFTTT and rPi](https://www.makeuseof.com/tag/automate-garage-door-ifttt-raspberry-pi/)
--[Trigger A Local Python App Remotely](https://www.codementor.io/@mattthommes/trigger-local-python-app-remotely-117wunbuah)
+### Some very useful related tutorials: 
+* -[Controlling gadgets with Google Home, IFTTT and Node-RED](https://dev.to/krusenas/controlling-gadgets-with-google-home-ifttt-and-node-red-3ea2)
+* -[IFTTT Maker Channel Behind a Router](https://hackaday.io/project/12714-ifttt-maker-channel-behind-a-router)
+* -[Operating a Garage door with IFTTT and rPi](https://www.makeuseof.com/tag/automate-garage-door-ifttt-raspberry-pi/)
+* -[Trigger A Local Python App Remotely](https://www.codementor.io/@mattthommes/trigger-local-python-app-remotely-117wunbuah)
 
 
 Share you project with us!  Join the HelloDrinkBot Facebook page [to share your projects.](https://www.facebook.com/groups/602734573508700/)
