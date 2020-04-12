@@ -20,7 +20,7 @@ HelloDrinkBot operates locally right out of the box.  This means it can interact
 To connect to the web, or to allow cloud-based services to send commands to your Pi, you'll need to find a way to securely allow the commands to come through. Some options include:
 1. [Port Forwarding & Dynamic DNS](https://pimylifeup.com/raspberry-pi-port-forwarding/) --(less secure)
 2. [Creating a 'tunnel' using NGROK](https://vatsalyagoel.com/setting-up-a-public-web-server-using-a-raspberry-pi-3/) -(more secure)
-3. Use an online service like WebRelay or Dweet.io to subscribe to the request.
+3. Use an online service like [Webhook Relay](https://webhookrelay.com/) or [Dweet.io](http://dweet.io/) to subscribe to the request. (most secure)
 
 
 ### Some very useful related tutorials: 
@@ -29,5 +29,4 @@ To connect to the web, or to allow cloud-based services to send commands to your
 * -[Operating a Garage door with IFTTT and rPi](https://www.makeuseof.com/tag/automate-garage-door-ifttt-raspberry-pi/)
 * -[Trigger A Local Python App Remotely](https://www.codementor.io/@mattthommes/trigger-local-python-app-remotely-117wunbuah)
 
-
-Share you project with us!  Join the HelloDrinkBot Facebook page [to share your projects.](https://www.facebook.com/groups/602734573508700/)
+### Share your project with us!  Join the HelloDrinkBot Facebook page [to share your projects.](https://www.facebook.com/groups/602734573508700/)
