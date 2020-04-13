@@ -9,7 +9,7 @@ Steps to setup your HelloDrinkBot are simple:
 
 ## Adjusting drinks from the Admin Mode
 
-To access Admin mode for the first time the username is `bartendro` and PW `boozemeup`.
+To access Admin mode for the first time the username is `bartendro` and PW `boozemeup`.  Partyrobotics did an excellent job documenting their admin backend for Bartendro,[check out their guide here. ](https://support.partyrobotics.com/Guide/How+to+Get+to+Bartendro's+Admin+Menu/2)
 
 ## Cleaning the pumps and lines
 1. Place your supply tubes in a clean glass of water. 
